@@ -3,7 +3,7 @@ This is a place for schedules, notes, and resources stemming from the Contour Of
 Please join us for Contour Office Hours every 1st and 3rd Thursday at 1-3pm ET / 10am-12pm PT.
 The schedule below reflects topics that will be discussed unless other topics arise during the office hours, and topics from a previous time slot can then be moved to the next.
 
-[Zoom link](TODO)
+[Zoom link](https://VMware.zoom.us/j/95887465029?pwd=QWx4bHplbEhNcE9naDN6QXlTeElaUT09)
 
 ## Office Hours schedule:
 
