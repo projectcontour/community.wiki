@@ -10,10 +10,10 @@ The schedule below reflects topics that will be discussed unless other topics ar
 * July 16
   * What’s an Ingress Controller? How does it work?
   * Setting up TCP (L4) Routes
-  * How to contribute to Contour, an open source project
+  * How to contribute to Contour
 * Aug 6
-  * Blue/Green Deployments (Draft post)
-  * Canary Deployments (Heptio Blog)
+  * Blue/Green Deployments
+  * Canary Deployments
 * Aug 20
   * How to debug Contour/Envoy when things go wrong?
 * Sept 3
