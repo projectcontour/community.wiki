@@ -5,6 +5,8 @@ The schedule below reflects topics that will be discussed unless other topics ar
 
 [Zoom link](https://VMware.zoom.us/j/95887465029?pwd=QWx4bHplbEhNcE9naDN6QXlTeElaUT09)
 
+[YouTube playlist of recordings](https://www.youtube.com/playlist?list=PL7bmigfV0EqRxTetM97zlIwVrJHfPf1aU)
+
 ## Office Hours schedule:
 
 * July 16
