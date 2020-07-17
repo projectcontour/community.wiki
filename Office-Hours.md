@@ -9,7 +9,7 @@ The schedule below reflects topics that will be discussed unless other topics ar
 
 ## Office Hours schedule:
 
-* July 16
+* July 16 ([recording](https://www.youtube.com/watch?v=jhXNjhbw7aA)
   * What’s an Ingress Controller? How does it work?
   * Setting up TCP (L4) Routes
   * How to contribute to Contour
