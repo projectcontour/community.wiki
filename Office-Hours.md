@@ -20,5 +20,6 @@ The schedule below reflects topics that will be discussed unless other topics ar
   * How to debug Contour/Envoy when things go wrong?
 * Sept 3
   * How Contour watched for Events, Processed (Builds DAG), then Convert to Envoy xDS
+  * Demo of Contour with Gatekeeper
 * Sept 17
   * Designing for failure, how to deploy so Contour/envoy can fail, as well as your apps
