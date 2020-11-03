@@ -25,4 +25,6 @@ The schedule below reflects topics that will be discussed unless other topics ar
   * Designing for failure, how to deploy so Contour/envoy can fail, as well as your apps
 * Oct 1
   * Hacktoberfest!
+* November 5
+  * secretName/Namespace (@jtigger, @Mikael Manukyan)
 
