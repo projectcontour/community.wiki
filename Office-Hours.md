@@ -5,7 +5,7 @@ The schedule below reflects topics that will be discussed unless other topics ar
 
 [Zoom link](https://zoom.us/j/96698475744?pwd=KzVUd3BZSWI2bWIxTmhjZ2d5QVcxUT09)
 
-[YouTube playlist of recordings](https://www.youtube.com/playlist?list=PL7bmigfV0EqRxTetM97zlIwVrJHfPf1aU)
+[YouTube playlist of recordings](https://www.youtube.com/playlist?list=PLk2K7YhXu5KsvsbLfcZ_atrcRnnKMdtSB)
 
 ## Office Hours schedule:
 
