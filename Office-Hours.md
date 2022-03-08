@@ -1,3 +1,5 @@
+**We do not use that file anymore**
+
 This is a place for schedules, notes, and resources stemming from the Contour Office Hours.
 
 Please join us for Contour Office Hours every 1st and 3rd Thursday at 1-3pm ET / 10am-12pm PT.
